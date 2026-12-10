@@ -1,0 +1,23 @@
+# Maven build output
+target/
+
+# IDE settings (each team member has their own)
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+out/
+
+# Java and operating system files
+*.class
+hs_err_pid*.log
+Thumbs.db
+.DS_Store
+
+# Local AI tool settings
+.claude/
+
+# Local backup copies of earlier stages
+snapshots/
