@@ -1,0 +1,242 @@
+/* Stylesheet for all screens. Player 1 is red, Player 2 is blue (see Theme.java). */
+
+.root {
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -p1: #ff4d5a;
+    -p2: #35a7ff;
+    -panel: rgba(18, 22, 32, 0.88);
+    -text: #f2f4f8;
+    -muted: #9aa4b8;
+}
+
+.letterbox {
+    -fx-background-color: #05070b;
+}
+
+/* ---------- Player colors ---------- */
+.player-one-text { -fx-text-fill: -p1; }
+.player-two-text { -fx-text-fill: -p2; }
+
+/* ---------- Menu ---------- */
+.menu-root {
+    -fx-background-color: linear-gradient(to bottom, #121826, #0a0d14);
+    -fx-padding: 20;
+}
+.menu-title {
+    -fx-font-size: 46px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -text;
+    -fx-letter-spacing: 4;
+}
+.menu-subtitle {
+    -fx-font-size: 14px;
+    -fx-text-fill: -muted;
+}
+.section-caption {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -muted;
+}
+.player-panel {
+    -fx-background-color: -panel;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-width: 2;
+    -fx-padding: 14;
+}
+.player-panel.player-one { -fx-border-color: -p1; }
+.player-panel.player-two { -fx-border-color: -p2; }
+.player-heading {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+.controls-text {
+    -fx-font-size: 12px;
+    -fx-text-fill: -muted;
+}
+.special-text {
+    -fx-font-size: 13px;
+    -fx-text-fill: #ffd166;
+}
+.stat-name {
+    -fx-font-size: 14px;
+    -fx-text-fill: -muted;
+}
+.stat-value {
+    -fx-font-size: 14px;
+    -fx-text-fill: -text;
+}
+
+.vehicle-card {
+    -fx-background-color: #1b2233;
+    -fx-background-radius: 10;
+    -fx-border-color: #2c3650;
+    -fx-border-radius: 10;
+    -fx-border-width: 2;
+    -fx-text-fill: -text;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+.vehicle-card:hover { -fx-background-color: #232c43; }
+.player-one .vehicle-card:selected {
+    -fx-border-color: -p1;
+    -fx-background-color: #3a1f27;
+}
+.player-two .vehicle-card:selected {
+    -fx-border-color: -p2;
+    -fx-background-color: #1c2f45;
+}
+
+.lap-button {
+    -fx-background-color: #1b2233;
+    -fx-background-radius: 8;
+    -fx-border-color: #2c3650;
+    -fx-border-radius: 8;
+    -fx-text-fill: -text;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-min-width: 56;
+    -fx-cursor: hand;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+.lap-button:selected {
+    -fx-background-color: #ffd166;
+    -fx-border-color: #ffd166;
+    -fx-text-fill: #10131c;
+}
+
+/* ---------- Progress bars (menu stats and HUD speed) ---------- */
+.stat-bar, .speed-bar {
+    -fx-accent: #ffd166;
+}
+.stat-bar > .track, .speed-bar > .track {
+    -fx-background-color: #2c3650;
+    -fx-background-radius: 4;
+}
+.stat-bar > .bar, .speed-bar > .bar {
+    -fx-background-color: -fx-accent;
+    -fx-background-radius: 4;
+    -fx-background-insets: 0;
+    -fx-padding: 4;
+}
+.player-one .speed-bar { -fx-accent: -p1; }
+.player-two .speed-bar { -fx-accent: -p2; }
+
+/* ---------- Buttons ---------- */
+.primary-button {
+    -fx-background-color: #ffd166;
+    -fx-background-radius: 10;
+    -fx-text-fill: #10131c;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-padding: 10 36 10 36;
+    -fx-cursor: hand;
+}
+.primary-button:hover { -fx-background-color: #ffe08f; }
+.start-button {
+    -fx-font-size: 22px;
+    -fx-padding: 12 60 12 60;
+}
+.secondary-button {
+    -fx-background-color: transparent;
+    -fx-background-radius: 10;
+    -fx-border-color: -muted;
+    -fx-border-radius: 10;
+    -fx-border-width: 2;
+    -fx-text-fill: -text;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-padding: 8 30 8 30;
+    -fx-cursor: hand;
+}
+.secondary-button:hover { -fx-background-color: rgba(255, 255, 255, 0.1); }
+
+/* ---------- HUD ---------- */
+.hud-panel {
+    -fx-background-color: -panel;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: #2c3650;
+    -fx-border-width: 2;
+    -fx-padding: 10 14 10 14;
+}
+.hud-panel.player-one { -fx-border-color: -p1; }
+.hud-panel.player-two { -fx-border-color: -p2; }
+.player-one .hud-name { -fx-text-fill: -p1; }
+.player-two .hud-name { -fx-text-fill: -p2; }
+.hud-name {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+.hud-caption {
+    -fx-font-size: 12px;
+    -fx-text-fill: -muted;
+}
+.hud-lap {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -text;
+}
+.hud-speed {
+    -fx-font-size: 15px;
+    -fx-text-fill: -text;
+}
+.hud-status {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffd166;
+}
+.hud-timer {
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -text;
+}
+.hud-help {
+    -fx-font-size: 11px;
+    -fx-text-fill: -muted;
+    -fx-text-alignment: center;
+}
+
+/* ---------- Countdown ---------- */
+.countdown {
+    -fx-font-size: 96px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(gaussian, black, 12, 0.6, 0, 0);
+}
+
+/* ---------- Winner popup ---------- */
+.winner-backdrop {
+    -fx-background-color: rgba(0, 0, 0, 0.65);
+}
+.winner-card {
+    -fx-background-color: #141a28;
+    -fx-background-radius: 16;
+    -fx-border-color: #ffd166;
+    -fx-border-radius: 16;
+    -fx-border-width: 3;
+    -fx-padding: 30 60 30 60;
+}
+.winner-heading {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffd166;
+}
+.winner-name {
+    -fx-font-size: 52px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -text;
+}
+.winner-details {
+    -fx-font-size: 16px;
+    -fx-text-fill: -muted;
+}
+.winner-time {
+    -fx-font-size: 20px;
+    -fx-text-fill: -text;
+    -fx-padding: 0 0 12 0;
+}
